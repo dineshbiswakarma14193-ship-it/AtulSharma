@@ -1,0 +1,13 @@
+NENA local model setup
+
+No model weights are bundled in this repository. Add only a model explicitly compatible with the LiteRT-LM Android runtime version used by the app.
+
+Before relying on this app offline, verify:
+1. The model loads from local app storage/assets without network access.
+2. A multi-turn conversation works in airplane mode.
+3. Memory survives app restarts.
+4. The selected model fits the device's available storage and RAM.
+
+The current Android bridge is starter code, not a verified production integration. Confirm its Kotlin API calls against the exact LiteRT-LM SDK release before treating the APK as functional.
+
+Offline speech recognition is a separate requirement and is not guaranteed by this project yet.
